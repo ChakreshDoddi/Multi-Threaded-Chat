@@ -1,0 +1,14 @@
+# IntelliJ & build
+.idea/
+*.iml
+out/
+build/
+target/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# App data (personal data repo lo vaddu)
+data/
+!data/.gitkeep
